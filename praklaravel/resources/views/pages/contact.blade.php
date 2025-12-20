@@ -13,11 +13,11 @@
         margin: 70px auto;
         padding: 45px;
         border-radius: 18px;
-        background: rgba(20, 20, 35, 0.6);
+        background: rgba(255, 255, 255, 0.6);
         backdrop-filter: blur(10px);
-        border: 1px solid rgba(0, 255, 255, 0.4);
+        border: 1px solid rgba(0, 134, 229, 0.4);
         box-shadow:
-            0 0 15px #00eaff,
+            0 0 15px #00306cff,
             0 0 40px rgba(0, 255, 255, 0.25);
     }
 
@@ -25,7 +25,7 @@
         font-size: 38px;
         font-weight: 900;
         text-transform: uppercase;
-        color: #00eaff;
+        color: #ffffffff;
         text-shadow: 
             0 0 10px #00eaff,
             0 0 20px #00eaff;
@@ -60,18 +60,18 @@
     <h1 class="cyber-title">Contact</h1>
 
     <ul class="cyber-list">
-        <li><span class="cyber-label">Nama:</span> Destiar Nur Fauzi</li>
-        <li><span class="cyber-label">NIM:</span> G.211.23.0005</li>
+        <li><span class="cyber-label">Nama:</span>Rifat Jibran Hudaya</li>
+        <li><span class="cyber-label">NIM:</span> G.211.23.0001</li>
         <li>
             <span class="cyber-label">Email:</span> 
-            <a class="cyber-link" href="mailto:destiarnurfauzi05@gmail.com">
-                destiarnurfauzi05@gmail.com
+            <a class="cyber-link" href="mailto:rifatjibranhudaya@gmail.com">
+                rifatjibranhudaya@gmail.com
             </a>
         </li>
         <li>
             <span class="cyber-label">WhatsApp:</span> 
-            <a class="cyber-link" href="https://wa.me/6285866665850" target="_blank">
-                0858-6666-5850
+            <a class="cyber-link" href="https://wa.me/087777994896" target="_blank">
+                0877-7799-4896
             </a>
         </li>
     </ul>

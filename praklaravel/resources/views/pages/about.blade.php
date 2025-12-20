@@ -52,7 +52,7 @@
     <h1 class="cyber-title">Tentang Saya</h1>
 
     <div class="cyber-text">
-        <p><span class="cyber-label">Nama:</span> Destiar Nur Fauzi</p>
+        <p><span class="cyber-label">Nama:</span> Rifat Jibran Hudaya</p>
         <p><span class="cyber-label">NIM:</span> G.211.23.0005</p>
     </div>
 
