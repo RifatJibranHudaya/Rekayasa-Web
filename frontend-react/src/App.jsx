@@ -2,6 +2,7 @@ import { Routes, Route, Link, useNavigate } from "react-router-dom";
 import Login from "./pages/Login";
 import PostList from "./pages/PostList";
 import PostForm from "./pages/PostForm";
+import ProtectedRoute from "./ProtectedRoute";
 
 export default function App() {
     const navigate = useNavigate();
@@ -63,8 +64,8 @@ export default function App() {
                 <Routes>
                     <Route path="/" element={<PostList />} />
                     <Route path="/login" element={<Login />} />
-                    <Route path="/posts/create" element={<PostForm />} />
-                    <Route path="/posts/edit/:id" element={<PostForm />} />
+                    <Route path="/posts/create" element={<ProtectedRoute><PostForm /></ProtectedRoute>} />
+                    <Route path="/posts/edit/:id" element={<ProtectedRoute><PostForm /></ProtectedRoute>} />
                 </Routes>
             </main>
         </div>
