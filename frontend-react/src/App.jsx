@@ -1,5 +1,6 @@
 import { Routes, Route, Link, useNavigate } from "react-router-dom";
 import Login from "./pages/Login";
+import Register from "./pages/Register";
 import PostList from "./pages/PostList";
 import PostForm from "./pages/PostForm";
 import ProtectedRoute from "./ProtectedRoute";
@@ -41,12 +42,20 @@ export default function App() {
 
                         {/* Login / Logout */}
                         {!token ? (
-                            <Link
-                                to="/login"
-                                className="bg-white text-indigo-600 px-5 py-2 rounded-full font-semibold hover:bg-gray-100 transition"
-                            >
-                                Login
-                            </Link>
+                            <div className="flex gap-3">
+                                <Link
+                                    to="/login"
+                                    className="bg-white text-indigo-600 px-5 py-2 rounded-full font-semibold hover:bg-gray-100 transition"
+                                >
+                                    Login
+                                </Link>
+                                <Link
+                                    to="/register"
+                                    className="bg-indigo-600 text-white px-5 py-2 rounded-full font-semibold hover:bg-indigo-700 transition"
+                                >
+                                    Register
+                                </Link>
+                            </div>
                         ) : (
                             <button
                                 onClick={logout}
@@ -64,6 +73,7 @@ export default function App() {
                 <Routes>
                     <Route path="/" element={<PostList />} />
                     <Route path="/login" element={<Login />} />
+                    <Route path="/register" element={<Register />} />
                     <Route path="/posts/create" element={<ProtectedRoute><PostForm /></ProtectedRoute>} />
                     <Route path="/posts/edit/:id" element={<ProtectedRoute><PostForm /></ProtectedRoute>} />
                 </Routes>

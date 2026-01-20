@@ -73,6 +73,13 @@ export default function Login() {
                 >
                     Login
                 </button>
+
+                <p className="text-center mt-4">
+                    Belum punya akun?{" "}
+                    <Link to="/register" className="text-indigo-600 hover:underline">
+                        Register di sini
+                    </Link>
+                </p>
             </form>
         </div>
     );
