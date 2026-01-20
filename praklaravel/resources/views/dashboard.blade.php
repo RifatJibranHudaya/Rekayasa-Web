@@ -15,7 +15,7 @@
 .dashboard-title {
     font-size: 1.8rem;
     font-weight: 800;
-    color: #1e293b; /* Dark Slate */
+    color: #1c3492; /* Dark Slate */
     margin-bottom: 8px;
 }
 

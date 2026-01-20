@@ -2,64 +2,60 @@
 
 <!-- ================== CYBERPUNK NAVBAR STYLE ================== -->
 <style>
-/* ==== NAVBAR CYBERPUNK NEON EFFECT ==== */
+/* ==== NAVBAR WHITE THEME ==== */
 nav {
-    background: rgba(10, 10, 20, 0.9) !important;
-    border-bottom: 2px solid rgba(0, 255, 255, 0.3) !important;
-    backdrop-filter: blur(10px);
+    background: #ffffff !important;
+    border-bottom: 2px solid #e5e7eb !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 
 /* Link Navigation */
 nav a {
-    color: #b7fffb !important;
-    text-shadow: 0 0 6px #00fff2;
+    color: #374151 !important;
     transition: 0.3s ease;
     font-weight: 500;
 }
 
 nav a:hover {
-    color: #ffffff !important;
-    text-shadow: 0 0 12px #00eaff;
+    color: #1f2937 !important;
 }
 
-/* Logo Glow */
+/* Logo */
 nav svg {
-    filter: drop-shadow(0 0 8px #00ffc8);
+    filter: none;
 }
 
 /* Dropdown tombol user */
 nav button {
-    background: rgba(0, 255, 255, 0.1) !important;
-    color: #aaffff !important;
-    border: 1px solid rgba(0, 255, 255, 0.3) !important;
-    backdrop-filter: blur(6px);
+    background: #f9fafb !important;
+    color: #374151 !important;
+    border: 1px solid #d1d5db !important;
 }
 
 nav button:hover {
-    background: rgba(0, 255, 255, 0.2) !important;
-    color: white !important;
-    text-shadow: 0 0 10px #00f6ff;
+    background: #f3f4f6 !important;
+    color: #111827 !important;
 }
 
 /* Mobile Hamburger */
 nav .p-2 {
-    background: rgba(0, 255, 255, 0.1);
+    background: #f9fafb;
     border-radius: 8px;
 }
 
 nav .p-2:hover {
-    background: rgba(0, 255, 255, 0.2);
+    background: #f3f4f6;
 }
 
 /* Mobile menu dropdown links */
 .sm\:hidden .space-y-1 a {
-    background: rgba(0, 255, 255, 0.08) !important;
+    background: #ffffff !important;
     border-left: 3px solid transparent;
 }
 
 .sm\:hidden .space-y-1 a:hover {
-    border-left: 3px solid #00fff2;
-    background: rgba(0, 255, 255, 0.18) !important;
+    border-left: 3px solid #3b82f6;
+    background: #f9fafb !important;
 }
 </style>
 <!-- ============================================================ -->
